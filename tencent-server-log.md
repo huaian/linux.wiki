@@ -85,3 +85,7 @@ If you do not wish to install this documentation in the future, use the
 'gem help env' for details.
 
 RubyGems system software updated
+
+
+
+bundle install
