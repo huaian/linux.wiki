@@ -15,6 +15,11 @@ yum -y install git
 
     2、生成新的ssh key
 
+
+gem
+
+gem update --system
+
 https://www.jianshu.com/p/5bb1e2ea4374
 
     ssh-keygen -t rsa
