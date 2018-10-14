@@ -1,3 +1,6 @@
+source /etc/profile.d/rvm.sh
+
+
 ssh 118.24.221.219
 yum install gem
 
