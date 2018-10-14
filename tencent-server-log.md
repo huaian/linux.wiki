@@ -16,6 +16,8 @@ yum -y install git
     2、生成新的ssh key
 
 
+curl -sSL https://rvm.io/mpapis.asc | sudo gpg --import -
+
 gem
 
 gem update --system
