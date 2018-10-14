@@ -36,3 +36,33 @@ https://www.jianshu.com/p/5bb1e2ea4374
 来源：CSDN 
 原文：https://blog.csdn.net/lcyaiym/article/details/76696039?utm_source=copy 
 版权声明：本文为博主原创文章，转载请附上博文链接！
+
+
+RubyGems installed the following executables:
+	/usr/bin/gem
+	/usr/bin/bundle
+RubyGems installed the following executables:
+	/usr/bin/gem
+	/usr/bin/bundle
+
+Ruby Interactive (ri) documentation was installed. ri is kind of like man 
+pages for Ruby libraries. You may access it like this:
+  ri Classname
+  ri Classname.class_method
+  ri Classname#instance_method
+If you do not wish to install this documentation in the future, use the
+--no-document flag, or set it as the default in your ~/.gemrc file. See
+'gem help env' for details.
+
+RubyGems system software updated
+
+Ruby Interactive (ri) documentation was installed. ri is kind of like man 
+pages for Ruby libraries. You may access it like this:
+  ri Classname
+  ri Classname.class_method
+  ri Classname#instance_method
+If you do not wish to install this documentation in the future, use the
+--no-document flag, or set it as the default in your ~/.gemrc file. See
+'gem help env' for details.
+
+RubyGems system software updated
