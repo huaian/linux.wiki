@@ -89,3 +89,20 @@ RubyGems system software updated
 
 
 bundle install
+
+
+Thank you for installing html-pipeline!
+You must bundle Filter gem dependencies.
+See html-pipeline README.md for more details.
+https://github.com/jch/html-pipeline#dependencies
+-------------------------------------------------
+[root@VM_0_3_centos selenide.github.io]# jekyll serve --detach
+Configuration file: /root/.ssh/selenide.github.io/_config.yml
+            Source: /root/.ssh/selenide.github.io
+       Destination: /root/.ssh/selenide.github.io/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating... 
+                    done in 22.762 seconds.
+ Auto-regeneration: disabled when running server detached.
+    Server address: http://127.0.0.1:4000
+Server detached with pid '18543'. Run `pkill -f jekyll' or `kill -9 18543' to stop the server.
