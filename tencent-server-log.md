@@ -16,6 +16,18 @@ yum -y install git
     2、生成新的ssh key
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 source /etc/profile.d/rvm.sh
 
 curl -sSL https://rvm.io/mpapis.asc | sudo gpg --import -
